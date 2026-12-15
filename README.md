@@ -1,4 +1,26 @@
-Great question. Here is exactly how your app calculates everything, step by step.
+# Learning Path Stats Lab
+
+Turn any learning roadmap into measurable scores, then stress-test it against real-world pressure such as time cuts, burnout and market shifts.
+
+You paste a roadmap (one topic per line, for example `[x] Arrays (3h)`), set a few stress sliders, and the app gives you:
+
+- a radar chart of six core scores with letter grades
+- a robustness score and the weakest points in the plan
+- live market "stress intel" pulled through Bright Data
+- AI-written improvement suggestions from Featherless
+
+Built for a hackathon with plain JavaScript on the frontend and a small Node.js server.
+
+## Run it
+
+```bash
+cp .env.example .env   # add your own keys; never commit this file
+npm start              # http://localhost:8787
+```
+
+The Featherless key can also be pasted into the UI instead of `.env`.
+
+## How the scores are calculated
 
 **End-to-End Flow**
 1. You type plan details and roadmap topics in index.html.
